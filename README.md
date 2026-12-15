@@ -43,7 +43,7 @@ Central-Skill-PIAS/
 |---|---|
 | `pias-workflow` | ask-matt, code-review, codebase-design, diagnosing-bugs, domain-modeling, grill-me, grill-with-docs, grilling, handoff, implement, implement-spec, improve-codebase-architecture, pr, prototype, research, resolving-merge-conflicts, retro, sentry-sdk-skill-creator, setup-matt-pocock-skills, tdd, teach, to-questionnaire, to-spec, to-tickets, triage, wait-what, wayfinder, wizard, writing-for-agents |
 | `usage-bar` | Mod (function hooks): prompt footer (desktop) or hint line (terminal) with coloured (green / yellow / red) 5h / 7d plan-limit bars, context fill and reset countdowns |
-| `antigravity` | **Third-party**, not PIAS code: [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) (MIT), pinned to commit `5f9e5a0` (v0.31.3). Hands bulk work to the Antigravity CLI (`agy`, Gemini). See [Third-party plugins](#third-party-plugins) |
+| `antigravity` | **Third-party**, not PIAS code: [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) (MIT), pinned to commit `8c3f878` (v0.32.3). Hands bulk work to the Antigravity CLI (`agy`, Gemini). See [Third-party plugins](#third-party-plugins) |
 
 ### Third-party plugins
 
@@ -51,7 +51,7 @@ Central-Skill-PIAS/
 
 Listed here by reference, not copied: `marketplace.json` points at the upstream repo at a fixed
 `sha`, so connected repos only get code that was reviewed. To take a newer upstream version,
-review the diff from `5f9e5a0` first, then bump the `sha`.
+review the diff from `8c3f878` first, then bump the `sha`.
 
 - **Enabled in every active PIAS repo** through `"antigravity@pias-skills": true` in each
   repo's `.claude/settings.json`. Don't put it in `~/.claude/settings.json`, and leave it out of
