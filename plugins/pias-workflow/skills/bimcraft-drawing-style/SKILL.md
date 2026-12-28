@@ -17,7 +17,7 @@ Work on a copy of the project. Everything goes through `bimcraft-cli run FILE --
 4. **Set up the view.** Apply the view template, crop, then make every grid end on one line so the bubbles align.
 5. **Annotate** from the building outwards: detail dimensions, room tags with leaders, bay dimensions, overall dimension, grid bubbles, section heads.
 6. **Place it** on its sheet with the title at the bottom right and, on plans, the elevation key beside it.
-7. **Look.** Export the sheet to PDF, view it whole and then zoomed in on each quarter. Done when no text touches other text, a line or the edge of its own shape, and every tag reads upright.
+7. **Look.** Export with true lines: `"page":{"dpi":300},"pdf":{"vector_projected_edges":true}`; without it, edges seen beyond the cut print as heavy black pictures. Render **every** sheet at about 130 dpi and read each one at full size: a contact sheet hides the mess. After a fix, look again at every sheet the fix could reach. Done when, on each sheet, no text touches other text, a line or the edge of its own shape, every tag reads upright, and every line can be named.
 
 ## Gotchas
 
@@ -33,6 +33,12 @@ Work on a copy of the project. Everything goes through `bimcraft-cli run FILE --
 - **An elevation shows footings.** Cover them with a masking region up to the ground line, and draw the `<P> 10` ground line along its top edge.
 - **A masking region hides level heads too.** Where site slabs run under the lowest heads, mask that strip, turn the heads off there and place `<P> Level Mark` annotations in line with the others.
 - **`modify` and `hide_elements` take ids or GUIDs, never names.** Section marks to hide on other plans exist only after the first run, so hide them in a second one.
+- **Place tags by looking for white.** Render the sheet without tags, then put each tag at the emptiest spot near its element. Fixed offsets land on beds, swings and dimensions.
+- **A room without a tag prints the default label.** When one tag serves two rooms, hide the second room's element in that view.
+- **A viewport covers the ones placed before it.** Place sections first, then the plan and the 3D view, or titles vanish.
+- **3D views: `visual_style` `hidden_line`, no background.** Hide the levels and grids.
+- **Lines nobody can name** come from beams under a plan, duct openings, slab edges, services, a ramp's triangles, or imported stairs and railings drawn as their hulls (crossing diagonals). Hide the element in that view, and draw a hidden stair's treads as detail lines.
+- **`hide_elements` adds to what is hidden;** it never replaces the list.
 - **An imported model can hold elements twice in one place.** Tag one, hide the other in 3D views, and report it: schedules count both.
 - **Stair `UP` and `DN` use BIMCraft's own lettering;** no setting changes it.
 - **An older BIMCraft can't open a file saved by a newer one.** Check the version the user runs before handing a file over.
