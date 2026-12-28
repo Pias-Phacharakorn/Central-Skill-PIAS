@@ -1,0 +1,3 @@
+interface:
+  display_name: "BIMCraft Drawing Style"
+  short_description: "Draw BIMCraft sheets in the house architectural style"
