@@ -41,7 +41,7 @@ Central-Skill-PIAS/
 
 | Plugin | Contents |
 |---|---|
-| `pias-workflow` | ask-matt, code-review, codebase-design, diagnosing-bugs, domain-modeling, grill-me, grill-with-docs, grilling, handoff, implement, implement-spec, improve-codebase-architecture, pr, prototype, research, resolving-merge-conflicts, retro, sentry-sdk-skill-creator, setup-matt-pocock-skills, tdd, teach, to-questionnaire, to-spec, to-tickets, triage, wait-what, wayfinder, wizard, writing-for-agents |
+| `pias-workflow` | ask-matt, bimcraft-drawing-style, code-review, codebase-design, diagnosing-bugs, domain-modeling, grill-me, grill-with-docs, grilling, handoff, implement, implement-spec, improve-codebase-architecture, pr, prototype, research, resolving-merge-conflicts, retro, sentry-sdk-skill-creator, setup-matt-pocock-skills, tdd, teach, to-questionnaire, to-spec, to-tickets, triage, wait-what, wayfinder, wizard, writing-for-agents |
 | `usage-bar` | Mod (function hooks): prompt footer (desktop) or hint line (terminal) with coloured (green / yellow / red) 5h / 7d plan-limit bars, context fill and reset countdowns |
 | `antigravity` | **Third-party**, not PIAS code: [yuting0624/antigravity-for-claude-code](https://github.com/yuting0624/antigravity-for-claude-code) (MIT), pinned to commit `8c3f878` (v0.32.3). Hands bulk work to the Antigravity CLI (`agy`, Gemini). See [Third-party plugins](#third-party-plugins) |
 
