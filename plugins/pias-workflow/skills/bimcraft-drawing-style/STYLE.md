@@ -12,12 +12,12 @@ Measured from a reference permit set on A3. Lengths are mm on paper unless they 
 
 | Series | Holds | Scale |
 |---|---|---|
-| AR0 | cover, 3D views | |
-| AR1 | plans, roof plan | 1:100 |
+| AR0 | cover, drawing list, 3D views | |
+| AR1 | site plan, plans, roof plan | 1:200 site, 1:100 |
 | AR2 | elevations | 1:100 |
 | AR3 | sections | 1:75 |
 | AR4 | stairs | 1:50 |
-| AR5 | bathrooms | 1:40, 1:30 |
+| AR5 | bathrooms | 1:30, 3D 1:40 |
 | any | details | 1:10, 1:5 |
 
 Numbers read `AR1-01`. One plan a sheet.

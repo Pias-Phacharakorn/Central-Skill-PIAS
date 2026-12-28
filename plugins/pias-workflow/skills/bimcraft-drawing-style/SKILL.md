@@ -29,5 +29,10 @@ Work on a copy of the project. Everything goes through `bimcraft-cli run FILE --
 - **A head turns with its line.** Use the head made for the line's direction: one for cuts drawn left to right, one for cuts drawn down the page.
 - **A view goes on one sheet.** Delete its old viewport before placing it again.
 - **Rooms need closing walls or separation lines.** An open corridor gets the room tag placed as an annotation, with its values typed.
+- **Cropping a section's sides shortens its line on the plans.** Keep the crop as wide as the line; cut the height only.
+- **An elevation shows footings.** Cover them with a masking region up to the ground line, and draw the `<P> 10` ground line along its top edge.
+- **A masking region hides level heads too.** Where site slabs run under the lowest heads, mask that strip, turn the heads off there and place `<P> Level Mark` annotations in line with the others.
+- **`modify` and `hide_elements` take ids or GUIDs, never names.** Section marks to hide on other plans exist only after the first run, so hide them in a second one.
+- **An imported model can hold elements twice in one place.** Tag one, hide the other in 3D views, and report it: schedules count both.
 - **Stair `UP` and `DN` use BIMCraft's own lettering;** no setting changes it.
 - **An older BIMCraft can't open a file saved by a newer one.** Check the version the user runs before handing a file over.
